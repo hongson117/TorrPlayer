@@ -23,13 +23,13 @@
 
 ---
 
-## 📥 Tải Xuống Chính Thức (Phiên bản hiện tại: v2.0.4)
+## 📥 Tải Xuống Chính Thức (Phiên bản hiện tại: v2.0.5)
 
 | Thiết bị | Liên kết tải / đăng ký | Hướng dẫn nhanh |
 |---|---|---|
 | **Android TV / TV Box / Điện thoại & Tablet Android** | [Bước 1: Đăng ký Tester (Web)](https://play.google.com/apps/testing/vn.lienson.torrplayer) • [Bước 2: Tải trên Google Play](https://play.google.com/store/apps/details?id=vn.lienson.torrplayer) | Đang mở **Closed Testing** trên Google Play |
-| **iPhone / iPad (iOS 17+)** | [Tải TorrPlayer-S-iOS-v2.0.4.ipa](https://github.com/hongson117/TorrPlayer/releases/latest/download/TorrPlayer-S-iOS-v2.0.4.ipa) | Cài qua Sideloadly / AltStore / SideStore / ESign |
-| **Apple TV (tvOS 17+)** | [Tải TorrPlayer-S-tvOS-v2.0.4.ipa](https://github.com/hongson117/TorrPlayer/releases/latest/download/TorrPlayer-S-tvOS-v2.0.4.ipa) | Cài qua Sideloadly / TVSideload |
+| **iPhone / iPad (iOS 17+)** | [Tải TorrPlayer-S-iOS-v2.0.5.ipa](https://github.com/hongson117/TorrPlayer/releases/latest/download/TorrPlayer-S-iOS-v2.0.5.ipa) | Cài qua Sideloadly / AltStore / SideStore / ESign |
+| **Apple TV (tvOS 17+)** | [Tải TorrPlayer-S-tvOS-v2.0.5.ipa](https://github.com/hongson117/TorrPlayer/releases/latest/download/TorrPlayer-S-tvOS-v2.0.5.ipa) | Cài qua Sideloadly / TVSideload |
 
 👉 Xem trang phát hành chính thức tại: **[Releases](https://github.com/hongson117/TorrPlayer/releases)**
 
